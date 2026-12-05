@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
 /* ---------------------------------------------------------
    Design tokens
@@ -6,41 +6,41 @@
    border, text, muted text, accent, spacing, radius, type.
 --------------------------------------------------------- */
 :root{
-  --bg:#0c0b0a;
-  --surface:#161411;
-  --surface-2:#1d1a16;
-  --border:rgba(255,255,255,.11);
-  --text:#eeece7;
-  --muted:#9a948a;
-  --accent:#dd8a3d;
-  --accent-soft:rgba(221,138,61,.14);
+  --bg:#111318;
+  --surface:#181c23;
+  --surface-2:#202631;
+  --border:rgba(223,230,239,.11);
+  --text:#edf1f5;
+  --muted:#9ba5b1;
+  --accent:#a8dc85;
+  --accent-soft:rgba(168,220,133,.11);
 
-  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 
-  --radius:5px;
-  --radius-sm:3px;
+  --radius:12px;
+  --radius-sm:8px;
 
   --sp-1:.5rem;
   --sp-2:1rem;
   --sp-3:1.5rem;
   --sp-4:2.5rem;
   --sp-5:4rem;
-  --sp-6:6.5rem;
+  --sp-6:6rem;
 
-  --header-h:64px;
-  --container:1180px;
+  --header-h:72px;
+  --container:1120px;
 }
 
 [data-theme="light"]{
-  --bg:#f6f4ef;
+  --bg:#f5f7f4;
   --surface:#ffffff;
-  --surface-2:#eeebe3;
-  --border:rgba(20,16,10,.12);
-  --text:#181511;
-  --muted:#6b655b;
-  --accent:#a1521a;
-  --accent-soft:rgba(161,82,26,.10);
+  --surface-2:#edf1ec;
+  --border:rgba(29,41,31,.12);
+  --text:#202820;
+  --muted:#667166;
+  --accent:#4e7c3a;
+  --accent-soft:rgba(78,124,58,.10);
 }
 
 /* ---------------------------------------------------------
@@ -384,349 +384,225 @@ footer a:hover{color:var(--accent);text-decoration-color:var(--accent)}
   [data-reveal].pre-reveal{opacity:1;transform:none}
 }
 
-
 /* ---------------------------------------------------------
-   Refined motion layer
-   Motion is used to communicate hierarchy, not decorate it.
+   Zidan portfolio refresh
+   Calm surfaces, readable type, restrained interaction.
 --------------------------------------------------------- */
-:root{
-  --ease-out:cubic-bezier(.22,1,.36,1);
-  --ease-spring:cubic-bezier(.2,.8,.2,1);
+body{
+  opacity:1;
+  background:var(--bg);
+  color:var(--text);
+  transition:background-color .24s ease,color .24s ease,opacity .2s ease;
 }
-
-/* Page entrance: short and quiet, so navigation never feels slow. */
-body.page-ready .hero-copy > *,
-body.page-ready .hero-visual,
-body.page-ready .page-head > *,
-body.page-ready .case-head > *{
-  animation:content-enter .72s var(--ease-out) both;
+body.page-ready{opacity:1}
+body.page-exit{opacity:0}
+html{scroll-behavior:smooth}
+.container{width:min(var(--container),calc(100% - 3rem))}
+#topbar{
+  background:color-mix(in srgb,var(--bg) 90%,transparent);
+  border-bottom-color:var(--border);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
 }
-body.page-ready .hero-copy > *:nth-child(1),
-body.page-ready .page-head > *:nth-child(1),
-body.page-ready .case-head > *:nth-child(1){animation-delay:.04s}
-body.page-ready .hero-copy > *:nth-child(2),
-body.page-ready .page-head > *:nth-child(2),
-body.page-ready .case-head > *:nth-child(2){animation-delay:.10s}
-body.page-ready .hero-copy > *:nth-child(3),
-body.page-ready .page-head > *:nth-child(3),
-body.page-ready .case-head > *:nth-child(3){animation-delay:.16s}
-body.page-ready .hero-copy > *:nth-child(4),
-body.page-ready .page-head > *:nth-child(4),
-body.page-ready .case-head > *:nth-child(4){animation-delay:.22s}
-body.page-ready .hero-copy > *:nth-child(5),
-body.page-ready .case-head > *:nth-child(5){animation-delay:.28s}
-body.page-ready .hero-visual{animation-delay:.18s}
+#topbar.scrolled{box-shadow:0 8px 28px rgba(0,0,0,.12)}
+[data-theme="light"] #topbar.scrolled{box-shadow:0 8px 24px rgba(30,45,30,.07)}
+.wordmark{font-size:1rem;letter-spacing:-.04em}
+nav.primary-nav a{font-size:.84rem}
+nav.primary-nav a::after{transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+nav.primary-nav a:hover::after,nav.primary-nav a.active::after{transform:scaleX(1)}
+.theme-btn{width:34px;height:34px;border-radius:9px;font-size:1rem}
 
-@keyframes content-enter{
-  from{opacity:0;transform:translateY(12px)}
-  to{opacity:1;transform:translateY(0)}
-}
-
-/* Navigation underline grows instead of abruptly appearing. */
-nav.primary-nav a::after{
-  transform:scaleX(0);
-  transform-origin:left;
-  transition:transform .28s var(--ease-out),background-color .2s ease;
-}
-nav.primary-nav a:hover::after{transform:scaleX(.55)}
-nav.primary-nav a.active::after{transform:scaleX(1)}
-
-/* Buttons have a restrained lift and a moving highlight. */
-.btn{
+.hero{
   position:relative;
-  overflow:hidden;
   isolation:isolate;
-  transition:
-    background-color .24s ease,
-    border-color .24s ease,
-    color .24s ease,
-    transform .24s var(--ease-out),
-    box-shadow .24s ease;
-}
-.btn::after{
-  content:"";
-  position:absolute;
-  inset:0 auto 0 -120%;
-  width:70%;
-  background:linear-gradient(100deg,transparent,rgba(255,255,255,.12),transparent);
-  transform:skewX(-18deg);
-  transition:left .55s var(--ease-out);
-  pointer-events:none;
-}
-.btn:hover{transform:translateY(-2px)}
-.btn:hover::after{left:150%}
-.btn:active{transform:translateY(0)}
-
-/* Project rows: the thumbnail has depth, while the row itself stays stable. */
-.index-row{
-  position:relative;
   overflow:hidden;
-  transition:
-    background-color .24s ease,
-    border-color .24s ease,
-    padding-left .28s var(--ease-out);
+  padding:clamp(5rem,10vw,8rem) 0 clamp(4rem,8vw,6.5rem);
 }
-.index-row::after{
+.hero::before{
   content:"";
   position:absolute;
-  left:0;
-  top:0;
-  bottom:0;
-  width:2px;
-  background:var(--accent);
-  transform:scaleY(0);
-  transform-origin:bottom;
-  transition:transform .34s var(--ease-out);
+  z-index:-1;
+  inset:0;
+  pointer-events:none;
+  opacity:.28;
+  background-image:
+    linear-gradient(to right,var(--border) 1px,transparent 1px),
+    linear-gradient(to bottom,var(--border) 1px,transparent 1px);
+  background-size:48px 48px;
+  mask-image:linear-gradient(90deg,#000 0%,transparent 78%);
+}
+.hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);gap:clamp(2.5rem,7vw,6rem)}
+.hero-copy{max-width:650px}
+.kicker{font-size:.74rem;letter-spacing:.09em;margin-bottom:1.1rem}
+.meta{gap:9px;margin-bottom:1.4rem;font-size:.82rem}
+.hero h1{
+  font-size:clamp(3rem,6.6vw,5.25rem);
+  line-height:.98;
+  letter-spacing:-.065em;
+  font-weight:750;
+  margin-bottom:1.4rem;
+}
+.hero h1 .accent{color:var(--accent)}
+.hero-desc{max-width:570px;font-size:1.02rem;line-height:1.8;margin-bottom:2rem;color:var(--muted)}
+.actions{gap:10px}
+.btn{
+  border-radius:9px;
+  padding:11px 17px;
+  font-size:.72rem;
+  letter-spacing:.035em;
+}
+.btn-primary{color:#172014}
+[data-theme="light"] .btn-primary{color:#fff}
+.btn-primary:hover{background:var(--text);border-color:var(--text);color:var(--bg)}
+.btn-outline:hover{background:var(--accent-soft)}
+.hero-visual{padding:10px 20px 24px 0}
+.hero-frame{
+  width:min(340px,100%);
+  aspect-ratio:4/5;
+  border-radius:18px;
+  border-color:var(--border);
+  box-shadow:0 24px 70px rgba(0,0,0,.18);
+}
+.hero-frame img{
+  filter:grayscale(12%) contrast(1.02) saturate(.82) brightness(.94);
+  transform:scale(1.015);
+  transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .4s ease;
+}
+.hero-frame:hover img{transform:scale(1.045);filter:grayscale(0) contrast(1.02) saturate(.95) brightness(.98)}
+.profile-float{
+  width:116px;
+  height:150px;
+  left:-28px;
+  bottom:-12px;
+  border-radius:12px;
+  border-color:var(--surface);
+  box-shadow:0 16px 42px rgba(0,0,0,.3);
+  transform:rotate(3deg);
+  cursor:default;
+  touch-action:auto;
+  will-change:auto;
+}
+.profile-float:active{cursor:default}
+
+.section{padding:clamp(3.5rem,7vw,5.5rem) 0}
+.section-head{margin-bottom:1.35rem}
+.section h2{font-size:clamp(1.35rem,2.3vw,1.7rem);letter-spacing:-.04em}
+.section-link{font-size:.74rem;text-decoration:none}
+.index-list{gap:8px;border:0}
+.index-row{
+  grid-template-columns:38px minmax(0,1fr) auto 76px;
+  gap:18px;
+  min-height:88px;
+  padding:15px 18px;
+  margin:0;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:color-mix(in srgb,var(--surface) 44%,transparent);
+  transition:background-color .2s ease,border-color .2s ease,transform .2s ease;
 }
 .index-row:hover{
   padding-left:18px;
-}
-.index-row:hover::after{transform:scaleY(1)}
-.index-thumb{
-  transition:transform .45s var(--ease-out),box-shadow .45s ease;
-}
-.index-thumb img{
-  transition:transform .65s var(--ease-out),filter .35s ease;
-}
-.index-row:hover .index-thumb{
-  transform:translateX(-2px);
-  box-shadow:0 10px 24px rgba(0,0,0,.16);
-}
-.index-row:hover .index-thumb img{
-  transform:scale(1.07);
-}
-
-/* Filter changes feel intentional rather than snapping. */
-.filter-btn{
-  transition:color .2s ease,transform .2s var(--ease-out);
-}
-.filter-btn:hover{transform:translateY(-1px)}
-.filter-btn::after{
-  transform:scaleX(0);
-  transform-origin:left;
-  transition:transform .28s var(--ease-out);
-}
-.filter-btn.active::after{transform:scaleX(1)}
-
-.project-card-hidden{
-  display:none!important;
-}
-
-/* Images get a very small ambient drift, not the usual obnoxious floating-card circus. */
-.hero-frame img{
-  transform:scale(1.025);
-  transition:transform 1.2s var(--ease-out),filter .5s ease;
-}
-.hero-frame:hover img{
-  transform:scale(1.055);
-  filter:grayscale(18%) contrast(1.05) brightness(.9);
-}
-.profile-float{
-  transition:box-shadow .35s ease;
-}
-.profile-float:hover{
-  box-shadow:0 22px 48px rgba(0,0,0,.56);
-}
-
-/* Case-study media and footer links use the same motion language. */
-.case-media{
-  transition:transform .5s var(--ease-out),box-shadow .5s ease,border-color .3s ease;
-}
-.case-media:hover{
-  transform:translateY(-3px);
-  box-shadow:0 18px 42px rgba(0,0,0,.16);
+  background:var(--surface);
   border-color:color-mix(in srgb,var(--accent) 42%,var(--border));
+  transform:translateY(-2px);
 }
-footer a{
-  transition:color .2s ease,text-decoration-color .2s ease;
+.index-num{font-size:.74rem}
+.index-main h3{font-size:.98rem;letter-spacing:-.02em}
+.index-main p{font-size:.83rem}
+.index-tag{font-size:.65rem;color:var(--muted)}
+.index-thumb{width:76px;height:54px;border-radius:8px}
+.index-thumb img{transition:transform .35s ease}
+.index-row:hover .index-thumb img{transform:scale(1.05)}
+.split-grid{grid-template-columns:1.2fr .8fr;gap:clamp(2rem,7vw,6rem)}
+.about-text p{max-width:600px;line-height:1.8}
+.pull-quote{
+  padding:18px 0 18px 22px;
+  border-left:2px solid var(--accent);
+  background:linear-gradient(90deg,var(--accent-soft),transparent 85%);
 }
+.pull-quote p{font-size:1.12rem;letter-spacing:-.025em}
+.skills-teaser-row{align-items:center}
+.skills-teaser-row h2{letter-spacing:-.04em}
+.skills-teaser-tags{font-size:.88rem}
+.page-head{padding:calc(var(--header-h) + 58px) 0 38px}
+.page-head h1,.case-head h1{font-size:clamp(2.4rem,5vw,3.8rem);letter-spacing:-.06em}
+.page-intro,.case-intro{font-size:1rem;line-height:1.8}
+.case-head{padding:calc(var(--header-h) + 58px) 0 34px}
+.case-tag{border-radius:8px;padding:5px 10px}
+.case-media{border-radius:14px}
+.filter-bar{gap:18px;padding-bottom:13px}
+.filter-btn{font-size:.72rem}
+.filter-btn.active::after{bottom:-14px}
+.case-nav{padding:2rem 0 4rem}
+footer{padding:3.5rem 0 2.5rem}
+footer h2{font-size:1rem;letter-spacing:-.03em}
+footer p{font-size:.82rem}
 
-/* Scroll reveals. JS only adds the class; CSS owns the animation. */
 .motion-reveal{
   opacity:0;
-  transform:translateY(18px);
-  transition:opacity .7s var(--ease-out),transform .7s var(--ease-out);
+  transform:translateY(12px);
+  transition:opacity .48s ease,transform .48s cubic-bezier(.2,.7,.2,1);
   transition-delay:var(--motion-delay,0ms);
 }
-.motion-reveal.is-visible{
-  opacity:1;
-  transform:none;
-}
-
-/* A tiny scroll-progress line. Useful feedback, no visual noise. */
+.motion-reveal.is-visible{opacity:1;transform:none}
+[data-reveal]{transition:opacity .48s ease,transform .48s ease}
+[data-reveal].pre-reveal{opacity:0;transform:translateY(12px)}
 #scroll-progress{
-  position:fixed;
-  z-index:110;
-  top:0;
-  left:0;
-  width:0;
+  width:100%;
   height:2px;
-  background:var(--accent);
-  transform-origin:left center;
-  pointer-events:none;
-  opacity:.9;
-}
-
-@media(max-width:640px){
-  .index-row:hover{padding-left:4px}
-  .index-row::after{display:none}
-}
-
-@media(prefers-reduced-motion:reduce){
-  body.page-ready .hero-copy > *,
-  body.page-ready .hero-visual,
-  body.page-ready .page-head > *,
-  body.page-ready .case-head > *{
-    animation:none;
-  }
-  .motion-reveal{
-    opacity:1;
-    transform:none;
-    transition:none;
-  }
-  #scroll-progress{display:none}
-  .btn:hover,.index-row:hover,.filter-btn:hover,.case-media:hover{transform:none}
-}
-
-
-/* ---------------------------------------------------------
-   Premium motion layer v2
---------------------------------------------------------- */
-html{scroll-behavior:smooth}
-
-/* Quiet ambient cursor light. It disappears on touch devices. */
-.cursor-spotlight{
-  position:fixed;
-  z-index:0;
-  width:420px;height:420px;
-  left:-210px;top:-210px;
-  border-radius:50%;
-  pointer-events:none;
-  opacity:.24;
-  background:radial-gradient(circle, color-mix(in srgb,var(--accent) 13%,transparent) 0%, transparent 68%);
-  will-change:transform;
-  mix-blend-mode:screen;
-}
-
-/* Keep actual content above the ambient light. */
-main, footer, #topbar{position:relative;z-index:1}
-
-/* Better navigation presence while scrolling. */
-#topbar{
-  transition:background-color .35s ease, border-color .35s ease, box-shadow .45s var(--ease-out), transform .35s var(--ease-out);
-}
-#topbar.scrolled{
-  box-shadow:0 10px 32px rgba(0,0,0,.14);
-  backdrop-filter:blur(14px) saturate(1.08);
-}
-
-/* Section headings gain a small editorial accent. */
-.section-head h2,
-.skills-teaser-row h2,
-.about-text h2{
-  position:relative;
-}
-.section-head h2::after,
-.skills-teaser-row h2::after,
-.about-text h2::after{
-  content:"";
-  display:block;
-  width:28px;height:2px;
-  margin-top:10px;
-  background:var(--accent);
   transform:scaleX(0);
-  transform-origin:left;
-  transition:transform .7s var(--ease-out) .12s;
+  transform-origin:left center;
+  background:var(--accent);
+  opacity:.85;
 }
-.section-in-view .section-head h2::after,
-.section-in-view .skills-teaser-row h2::after,
-.section-in-view .about-text h2::after{transform:scaleX(1)}
+a,button{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+::selection{background:var(--accent);color:#152012}
 
-/* Hero typography enters with a slight clip reveal instead of a generic fade. */
-body.page-ready .hero-copy h1{
-  animation:hero-title-in .95s var(--ease-out) .14s both;
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;justify-content:flex-start;padding:0 20px 22px 28px}
+  .hero-frame{width:220px}
+  .profile-float{width:98px;height:126px;left:-10px;bottom:-8px}
+  .split-grid{grid-template-columns:1fr;gap:2rem}
 }
-@keyframes hero-title-in{
-  from{opacity:0;transform:translateY(22px);clip-path:inset(0 0 100% 0)}
-  to{opacity:1;transform:none;clip-path:inset(0 0 0 0)}
-}
-
-/* Micro shimmer on image frames, activated only on hover. */
-.hero-frame,.case-media,.index-thumb{
-  isolation:isolate;
-}
-.hero-frame::after,.case-media::after,.index-thumb::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  pointer-events:none;
-  opacity:0;
-  background:radial-gradient(circle at var(--glow-x,50%) var(--glow-y,50%),rgba(255,255,255,.14),transparent 34%);
-  transition:opacity .35s ease;
-  z-index:2;
-}
-.hero-frame:hover::after,.case-media:hover::after,.index-thumb:hover::after{opacity:1}
-
-/* Magnetic controls stay anchored while reacting to the pointer. */
-.magnetic-active{
-  transform:translate3d(var(--mx,0),var(--my,0),0) translateY(-2px)!important;
-}
-.theme-btn.magnetic-active{transform:translate3d(var(--mx,0),var(--my,0),0) scale(1.06)!important}
-
-/* Card tilt, kept intentionally tiny. */
-.case-media,.index-thumb,.pull-quote{
-  transform-style:preserve-3d;
-  transition:transform .55s var(--ease-out),box-shadow .45s ease,border-color .3s ease;
-}
-.case-media.tilt-active,.index-thumb.tilt-active,.pull-quote.tilt-active{
-  transform:perspective(900px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) translateY(-3px);
-}
-
-/* Project rows get a subtle text shift rather than a full-card wobble. */
-.index-row .index-main h3,
-.index-row .index-main p,
-.index-row .index-tag{
-  transition:transform .42s var(--ease-out),color .25s ease;
-}
-.index-row:hover .index-main h3{transform:translateX(4px)}
-.index-row:hover .index-main p{transform:translateX(2px)}
-.index-row:hover .index-tag{color:var(--accent);transform:translateX(-3px)}
-
-/* Index numbers slide vertically when the row enters the viewport. */
-.number-reveal{display:inline-block;overflow:hidden;vertical-align:top}
-.number-reveal::first-letter{}
-.number-visible{animation:number-in .6s var(--ease-out) both}
-@keyframes number-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-
-/* Footer links get a clean underline sweep. */
-footer a,.section-link,.btn-ghost{
-  text-decoration-thickness:1px;
-  text-underline-offset:5px;
-  text-decoration-color:transparent;
-  transition:color .25s ease,text-decoration-color .35s ease,transform .3s var(--ease-out);
-}
-footer a:hover,.section-link:hover,.btn-ghost:hover{
-  text-decoration-color:currentColor;
-  transform:translateX(2px);
-}
-
-/* Page exit becomes a proper visual transition. */
-body.page-exit main,body.page-exit footer{
-  opacity:0;
-  transform:translateY(-8px);
-  transition:opacity .22s ease,transform .22s var(--ease-out);
-}
-
 @media(max-width:640px){
-  .cursor-spotlight{display:none}
-  .case-media.tilt-active,.index-thumb.tilt-active,.pull-quote.tilt-active{transform:translateY(-2px)}
+  .container{width:min(100% - 2.25rem,var(--container))}
+  #topbar{height:64px;--header-h:64px}
+  nav.primary-nav{gap:9px}
+  nav.primary-nav .links{gap:11px}
+  nav.primary-nav a{font-size:.72rem}
+  .theme-btn{width:30px;height:30px}
+  .hero{padding:3.25rem 0 3.75rem}
+  .hero::before{background-size:36px 36px;opacity:.2}
+  .hero-visual{padding:0 14px 18px 18px}
+  .hero-frame{width:166px}
+  .profile-float{width:78px;height:100px;left:-8px;bottom:-9px}
+  .hero h1{font-size:clamp(2.8rem,13vw,4.2rem)}
+  .hero-desc{font-size:.96rem}
+  .section{padding:3.5rem 0}
+  .index-list{gap:7px}
+  .index-row{grid-template-columns:26px minmax(0,1fr);gap:10px;padding:14px 12px;min-height:76px}
+  .index-tag,.index-thumb{display:none}
+  .index-row:hover{padding-left:12px}
+  .index-main h3{font-size:.94rem}
+  .index-main p{font-size:.8rem}
+  .page-head{padding:calc(var(--header-h) + 38px) 0 28px}
+  .case-head{padding:calc(var(--header-h) + 38px) 0 26px}
+  .skills-teaser-row{align-items:flex-start}
+  .skills-teaser-tags{line-height:1.9}
 }
-
+@media(max-width:390px){
+  .container{width:min(100% - 1.5rem,var(--container))}
+  .wordmark{font-size:.85rem}
+  nav.primary-nav{gap:7px}
+  nav.primary-nav .links{gap:8px}
+  nav.primary-nav a{font-size:.66rem}
+  .theme-btn{width:27px;height:27px}
+}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .cursor-spotlight{display:none}
-  .section-head h2::after,.skills-teaser-row h2::after,.about-text h2::after{transform:scaleX(1);transition:none}
-  body.page-ready .hero-copy h1{animation:none}
-  .magnetic-active,.case-media.tilt-active,.index-thumb.tilt-active,.pull-quote.tilt-active{transform:none!important}
-  body.page-exit main,body.page-exit footer{opacity:1;transform:none}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  [data-reveal].pre-reveal,.motion-reveal{opacity:1;transform:none}
+  #scroll-progress{display:none}
 }
