@@ -1,58 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>404 — Page Not Found | Zidan</title>
-<meta name="description" content="Page not found.">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/main.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d11">
+  <meta name="description" content="The page you are looking for could not be found.">
+  <link rel="canonical" href="https://zidanz.my.id/404.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zidan">
+  <meta property="og:title" content="Page not found — Zidan">
+  <meta property="og:description" content="The page you are looking for could not be found.">
+  <meta property="og:url" content="https://zidanz.my.id/404.html">
+  <meta property="og:image" content="https://zidanz.my.id/images/hero-bg.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Page not found — Zidan">
+  <meta name="twitter:description" content="The page you are looking for could not be found.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <title>Page not found — Zidan</title>
 </head>
-<body>
+<body data-page="">
 <a class="skip-link" href="#main">Skip to content</a>
-<header id="topbar">
-  <div class="container nav">
-    <a class="wordmark" href="index.html">zidan<span>.</span></a>
-    <nav class="primary-nav" aria-label="Primary">
-      <div class="links">
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="generic.html">About</a>
-        <a href="elements.html">Skills</a>
-        <a href="index.html#contact">Contact</a>
-      </div>
-      <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle light/dark theme">☾</button>
+<header class="site-header" id="topbar">
+  <div class="container nav-shell">
+    <a class="brand" href="index.html" aria-label="Zidan home">
+      <span class="brand-mark">z</span><span class="brand-name">zidan<span>.</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-controls="siteNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="index.html" data-page-link="home">Home</a>
+      <a href="projects.html" data-page-link="projects">Projects</a>
+      <a href="generic.html" data-page-link="about">About</a>
+      <a href="elements.html" data-page-link="skills">Skills</a>
+      <a class="nav-github" href="https://github.com/zidanshaw" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </nav>
   </div>
 </header>
-
-<main id="main">
-  <section class="notfound">
-    <div class="container">
-      <p class="kicker">404</p>
-      <h1>Page not found.</h1>
-      <p class="page-intro">The page you're looking for doesn't exist, got moved, or the URL's just wrong. Let's get you back on track.</p>
-      <div class="actions" style="margin-top:26px">
-        <a class="btn btn-primary" href="index.html">Back to home</a>
-        <a class="btn btn-outline" href="projects.html">See projects</a>
+<main id="main"><section class="container not-found"><span class="eyebrow">404 / NOT FOUND</span><h1>This page took a wrong turn.</h1><p>The address may be outdated, or the page may have moved. Nothing particularly mysterious. Let's get you back to the useful part.</p><div class="button-row" style="margin-top:26px"><a class="button button-primary" href="index.html">Back home <span class="arrow">↗</span></a><a class="button" href="projects.html">Browse projects</a></div></section></main>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-main">
+      <div>
+        <a class="footer-brand" href="index.html">zidan<span>.</span></a>
+        <p class="footer-note">Learning by building. Based in Indonesia.</p>
       </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="projects.html">Projects</a><a href="generic.html">About</a>
+        <a href="elements.html">Skills</a><a href="https://github.com/zidanshaw" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
     </div>
-  </section>
-</main>
-
-<footer id="contact">
-  <div class="container footer-grid">
-    <div>
-      <h2>Zidan</h2>
-      <p>Student &amp; Tech Enthusiast · Indonesia</p>
-      <p>GitHub: <a href="https://github.com/zidan" target="_blank" rel="noopener">github.com/zidan</a></p>
-    </div>
-    <p>© Zidan</p>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> Zidan Azka</span><span>Designed and built with care.</span></div>
   </div>
 </footer>
-
-<script>document.body.classList.add('page-ready');</script>
 <script src="assets/main.js" defer></script>
-</body>
-</html>
+</body></html>

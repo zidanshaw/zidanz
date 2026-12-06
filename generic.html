@@ -1,84 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>About — Zidan</title>
-<link rel="stylesheet" href="assets/css/main.css">
-<meta name="description" content="About Zidan — a student who likes computers, coding, Linux, web design and figuring things out by building.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="About — Zidan">
-<meta property="og:description" content="About Zidan — a student who likes computers, coding, Linux, web design and figuring things out by building.">
-<meta property="og:image" content="images/profile.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="About — Zidan">
-<meta name="twitter:description" content="About Zidan — a student who likes computers, coding, Linux, web design and figuring things out by building.">
-<meta name="twitter:image" content="images/profile.jpg">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<!-- Google Analytics: replace G-XXXXXXXXXX with your real GA4 Measurement ID from analytics.google.com -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d11">
+  <meta name="description" content="A little about Zidan, learning through practical projects, web development, Linux, and technology.">
+  <link rel="canonical" href="https://zidanz.my.id/generic.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zidan">
+  <meta property="og:title" content="About — Zidan">
+  <meta property="og:description" content="A little about Zidan, learning through practical projects, web development, Linux, and technology.">
+  <meta property="og:url" content="https://zidanz.my.id/generic.html">
+  <meta property="og:image" content="https://zidanz.my.id/images/hero-bg.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About — Zidan">
+  <meta name="twitter:description" content="A little about Zidan, learning through practical projects, web development, Linux, and technology.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <title>About — Zidan</title>
 </head>
-<body>
+<body data-page="about">
 <a class="skip-link" href="#main">Skip to content</a>
-<header id="topbar">
-  <div class="container nav">
-    <a class="wordmark" href="index.html">zidan<span>.</span></a>
-    <nav class="primary-nav" aria-label="Primary">
-      <div class="links">
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a class="active" href="generic.html">About</a>
-        <a href="elements.html">Skills</a>
-        <a href="index.html#contact">Contact</a>
-      </div>
-      <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle light/dark theme">☾</button>
+<header class="site-header" id="topbar">
+  <div class="container nav-shell">
+    <a class="brand" href="index.html" aria-label="Zidan home">
+      <span class="brand-mark">z</span><span class="brand-name">zidan<span>.</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-controls="siteNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="index.html" data-page-link="home">Home</a>
+      <a href="projects.html" data-page-link="projects">Projects</a>
+      <a href="generic.html" data-page-link="about">About</a>
+      <a href="elements.html" data-page-link="skills">Skills</a>
+      <a class="nav-github" href="https://github.com/zidanshaw" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </nav>
   </div>
 </header>
-
 <main id="main">
-  <header class="page-head container">
-    <p class="kicker">About me</p>
-    <h1>Behind the screen.</h1>
-    <p class="page-intro">I'm Zidan, a student and technology enthusiast. I learn mostly by building, experimenting, troubleshooting, and occasionally wondering why the computer chose violence.</p>
-  </header>
-
-  <section class="section" style="padding-top:0">
-    <div class="container about-grid">
-      <div>
-        <h2>What I do</h2>
-        <p>I explore web development, programming, Linux, computer systems and game-related projects. I like taking an idea and turning it into something I can actually run.</p>
-        <ul class="tag-list">
-          <li>Web Development</li><li>Programming</li><li>Linux</li><li>Windows</li><li>Gaming</li>
-        </ul>
-      </div>
-      <div>
-        <h2>How I learn</h2>
-        <ol class="steps-list">
-          <li>Build small projects.</li>
-          <li>Test things myself.</li>
-          <li>Read documentation when stuck.</li>
-          <li>Troubleshoot instead of giving up.</li>
-          <li>Repeat until it works.</li>
-        </ol>
+  <header class="page-intro container"><div class="page-topline"><span class="eyebrow">A bit of context</span><span class="page-index">02 — ABOUT</span></div><h1>Curious about how things work.</h1><p>I'm Zidan, a student interested in computers, programming, web design, Linux, and the systems behind the tools I use.</p></header>
+  <section class="section" style="padding-top:20px">
+    <div class="container about-layout">
+      <figure class="about-photo reveal"><img src="images/hero-bg.jpg" alt="Volcanic landscape at sunrise" loading="lazy"><figcaption>Curiosity is a good starting point.</figcaption></figure>
+      <div class="about-copy">
+        <div class="about-block reveal"><h2>Build first. Learn deeper.</h2><p>I learn best when I can try an idea, see what happens, and work through the problems that appear. That might mean building a small website, testing a Linux distribution, setting up a service, or understanding why a device behaves a certain way.</p></div>
+        <div class="about-block reveal"><h2>What I spend time exploring</h2><p>My interests sit around software and the systems that run it. I enjoy connecting the visual side of development with the practical side of configuration, debugging, and maintenance.</p><div class="interest-list"><span>Web development</span><span>Programming</span><span>Linux</span><span>Windows</span><span>Android</span><span>Self-hosting</span></div></div>
+        <div class="about-block reveal"><h2>How I approach a problem</h2><p>I try to keep the process simple: understand the goal, change one thing at a time, test the result, and keep what works. Clear documentation and maintainable code matter more to me than adding complexity for its own sake.</p></div>
       </div>
     </div>
   </section>
+  <section class="section" style="padding-top:10px"><div class="container"><div class="section-heading reveal"><div><span class="eyebrow">The learning loop</span><h2>Three simple steps.</h2></div></div><div class="learning-grid"><article class="learning-card reveal"><small>01 / EXPLORE</small><h3>Start with a question</h3><p>Find out what a tool or system is supposed to do before changing it.</p></article><article class="learning-card reveal"><small>02 / EXPERIMENT</small><h3>Test it in practice</h3><p>Build a small version, observe the result, and troubleshoot what breaks.</p></article><article class="learning-card reveal"><small>03 / IMPROVE</small><h3>Keep it understandable</h3><p>Remove unnecessary complexity and document the useful parts.</p></article></div></div></section>
+  <section class="section" style="padding-top:0"><div class="container contact-band reveal"><span class="eyebrow">Elsewhere</span><h2>See what I'm working on.</h2><p>My GitHub profile is the best place to find the code behind these experiments.</p><a class="button button-primary" href="https://github.com/zidanshaw" target="_blank" rel="noopener noreferrer">GitHub profile <span class="arrow">↗</span></a></div></section>
 </main>
-
-<footer id="contact">
-  <div class="container footer-grid">
-    <div>
-      <h2>Contact</h2>
-      <p>Zidan · Indonesia</p>
-      <p>GitHub: <a href="https://github.com/zidan" target="_blank" rel="noopener">github.com/zidan</a></p>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-main">
+      <div>
+        <a class="footer-brand" href="index.html">zidan<span>.</span></a>
+        <p class="footer-note">Learning by building. Based in Indonesia.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="projects.html">Projects</a><a href="generic.html">About</a>
+        <a href="elements.html">Skills</a><a href="https://github.com/zidanshaw" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
     </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> Zidan Azka</span><span>Designed and built with care.</span></div>
   </div>
 </footer>
-
 <script src="assets/main.js" defer></script>
-</body>
-</html>
+</body></html>

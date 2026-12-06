@@ -1,80 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Minecraft Server — Zidan</title>
-<link rel="stylesheet" href="assets/css/main.css">
-<meta name="description" content="PaperMC, Java, networking and self-hosting experiments by Zidan.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Minecraft Server — Zidan">
-<meta property="og:description" content="PaperMC, Java, networking and self-hosting experiments by Zidan.">
-<meta property="og:image" content="images/profile.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Minecraft Server — Zidan">
-<meta name="twitter:description" content="PaperMC, Java, networking and self-hosting experiments by Zidan.">
-<meta name="twitter:image" content="images/profile.jpg">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<!-- Google Analytics: replace G-XXXXXXXXXX with your real GA4 Measurement ID from analytics.google.com -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d11">
+  <meta name="description" content="A self-hosting experiment built around PaperMC, Java, networking, and learning the basics of server administration.">
+  <link rel="canonical" href="https://zidanz.my.id/project-minecraft.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zidan">
+  <meta property="og:title" content="Minecraft Server — Zidan">
+  <meta property="og:description" content="A self-hosting experiment built around PaperMC, Java, networking, and learning the basics of server administration.">
+  <meta property="og:url" content="https://zidanz.my.id/project-minecraft.html">
+  <meta property="og:image" content="https://zidanz.my.id/images/hero-bg.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Minecraft Server — Zidan">
+  <meta name="twitter:description" content="A self-hosting experiment built around PaperMC, Java, networking, and learning the basics of server administration.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <title>Minecraft Server — Zidan</title>
 </head>
-<body>
+<body data-page="projects">
 <a class="skip-link" href="#main">Skip to content</a>
-<header id="topbar">
-  <div class="container nav">
-    <a class="wordmark" href="index.html">zidan<span>.</span></a>
-    <nav class="primary-nav" aria-label="Primary">
-      <div class="links">
-        <a href="index.html">Home</a>
-        <a class="active" href="projects.html">Projects</a>
-        <a href="generic.html">About</a>
-        <a href="elements.html">Skills</a>
-        <a href="index.html#contact">Contact</a>
-      </div>
-      <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle light/dark theme">☾</button>
+<header class="site-header" id="topbar">
+  <div class="container nav-shell">
+    <a class="brand" href="index.html" aria-label="Zidan home">
+      <span class="brand-mark">z</span><span class="brand-name">zidan<span>.</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-controls="siteNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="index.html" data-page-link="home">Home</a>
+      <a href="projects.html" data-page-link="projects">Projects</a>
+      <a href="generic.html" data-page-link="about">About</a>
+      <a href="elements.html" data-page-link="skills">Skills</a>
+      <a class="nav-github" href="https://github.com/zidanshaw" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </nav>
   </div>
 </header>
-
 <main id="main">
-  <article>
-    <header class="case-head container">
-      <p class="kicker">Project 03 of 05 — Gaming</p>
-      <h1>Minecraft Server</h1>
-      <p class="case-intro">PaperMC, Java, networking and self-hosting experiments by Zidan.</p>
-      <span class="case-tag">Gaming</span>
+  <article class="container">
+    <header class="case-hero">
+      <a class="breadcrumb" href="projects.html">← Back to projects</a>
+      <div class="case-heading"><div><span class="eyebrow">GAMING / PROJECT 03</span><h1>Minecraft Server</h1><p>A self-hosting experiment built around PaperMC, Java, networking, and learning the basics of server administration.</p></div><span class="case-number">03 / 05</span></div>
+      <div class="case-cover reveal "><img src="images/project-minecraft.jpg" alt="Minecraft world used for the server project" loading="lazy"></div>
     </header>
-
-    <div class="container case-body">
-      <div class="case-media"><img src="images/project-minecraft.jpg" alt="Minecraft Server" loading="lazy" style="object-position:center 35%"></div>
-      <div class="case-text">
-        <h2>Overview</h2>
-        <p>Self-hosted a PaperMC Minecraft server from the ground up — Java setup, port forwarding and networking, performance tuning, and basic plugin configuration. A hands-on way to learn server administration and networking fundamentals.</p>
+    <div class="case-content">
+      <div class="case-copy">
+        <section class="reveal"><span class="eyebrow">Overview</span><h2 style="margin-top:12px">The idea behind it.</h2><p>Running a Minecraft server turns a familiar game into a practical systems project. It introduces server configuration, Java runtime management, networking concepts, and the trade-offs involved in keeping a service responsive.</p></section>
+        <section class="reveal" style="margin-top:48px"><span class="eyebrow">Focus areas</span><h2 style="margin-top:12px">What I explored.</h2><ul><li>Java runtime and PaperMC setup</li><li>Server configuration and plugin management</li><li>Networking concepts and performance tuning</li></ul></section>
+        <section class="reveal" style="margin-top:48px"><span class="eyebrow">Takeaway</span><h2 style="margin-top:12px">One thing worth keeping.</h2><p>A game server is also a small lesson in how real services are configured and maintained.</p></section>
       </div>
+      <aside class="case-aside reveal"><h3>Project notes</h3><div class="case-detail"><small>Category</small><span>Gaming</span></div><div class="case-detail"><small>Type</small><span>Self-hosting</span></div><div class="case-detail"><small>Tools / topics</small><span>PaperMC · Java · Networking</span></div><div class="case-detail"><small>Project</small><span>03 of 05</span></div></aside>
     </div>
-
-    <nav class="case-nav container" aria-label="Other projects">
-      <a class="case-nav-link prev" href="project-linux.html"><span class="dir">← Previous</span><span class="name">Linux Experiments</span></a>
-      <a class="case-nav-link all" href="projects.html">All projects</a>
-      <a class="case-nav-link next" href="project-android.html"><span class="dir">Next →</span><span class="name">Android Experiments</span></a>
-    </nav>
+    <nav class="case-navigation" aria-label="Other projects"><a href="project-linux.html"><small>← Previous · 02</small>Linux Experiments</a><a class="next" href="project-android.html"><small>Next · 04 →</small>Android Experiments</a></nav>
   </article>
 </main>
-
-<footer id="contact">
-  <div class="container footer-grid">
-    <div>
-      <h2>Zidan</h2>
-      <p>More projects coming as I build them.</p>
-      <p>GitHub: <a href="https://github.com/zidan" target="_blank" rel="noopener">github.com/zidan</a></p>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-main">
+      <div>
+        <a class="footer-brand" href="index.html">zidan<span>.</span></a>
+        <p class="footer-note">Learning by building. Based in Indonesia.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="projects.html">Projects</a><a href="generic.html">About</a>
+        <a href="elements.html">Skills</a><a href="https://github.com/zidanshaw" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
     </div>
-    <p>© Zidan</p>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> Zidan Azka</span><span>Designed and built with care.</span></div>
   </div>
 </footer>
-
 <script src="assets/main.js" defer></script>
-</body>
-</html>
+</body></html>

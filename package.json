@@ -1,11 +1,11 @@
 {
   "name": "zidan-portfolio",
   "private": true,
-  "version": "1.0.0",
-  "description": "Zidan's portfolio with a typed frontend and optional FastAPI backend.",
+  "version": "2.0.0",
+  "description": "A lightweight, dark portfolio built with semantic HTML, CSS, and TypeScript.",
   "scripts": {
-    "build": "tsc",
-    "check": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json && node scripts/validate.mjs",
+    "check": "tsc -p tsconfig.json && node scripts/validate.mjs",
     "validate": "node scripts/validate.mjs"
   },
   "devDependencies": {

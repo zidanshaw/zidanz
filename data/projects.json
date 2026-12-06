@@ -3,16 +3,16 @@
     "id": "profile",
     "number": "01",
     "title": "Personal Profile Website",
-    "description": "HTML, CSS and JavaScript profile UI with responsive design.",
+    "description": "A lightweight portfolio built with HTML, CSS, and TypeScript.",
     "category": "Web",
     "href": "project-profile.html",
-    "image": "images/project-portfolio.jpg"
+    "image": "images/project-profile.svg"
   },
   {
     "id": "linux",
     "number": "02",
     "title": "Linux Experiments",
-    "description": "Distribution testing, terminal work, configuration and system setup.",
+    "description": "Distribution testing, terminal workflows, and configuration.",
     "category": "Linux",
     "href": "project-linux.html",
     "image": "images/project-linux.jpg"
@@ -21,7 +21,7 @@
     "id": "minecraft",
     "number": "03",
     "title": "Minecraft Server",
-    "description": "PaperMC, Java, networking and self-hosting experiments.",
+    "description": "PaperMC, Java, networking, and server configuration.",
     "category": "Gaming",
     "href": "project-minecraft.html",
     "image": "images/project-minecraft.jpg"
@@ -30,18 +30,18 @@
     "id": "android",
     "number": "04",
     "title": "Android Experiments",
-    "description": "Launcher tuning, Android customization and mobile testing.",
+    "description": "Launcher configuration, ROM research, and device testing.",
     "category": "Android",
     "href": "project-android.html",
-    "image": "images/project-android.jpg"
+    "image": "images/project-android.svg"
   },
   {
     "id": "dualboot",
     "number": "05",
     "title": "Dual Boot Setup",
-    "description": "Windows and Linux partitioning experiments.",
+    "description": "Windows, Linux, partitions, and UEFI boot configuration.",
     "category": "Systems",
     "href": "project-dualboot.html",
-    "image": "images/project-dualboot.jpg"
+    "image": "images/project-dualboot.svg"
   }
 ]

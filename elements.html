@@ -1,85 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Skills — Zidan</title>
-<link rel="stylesheet" href="assets/css/main.css">
-<meta name="description" content="Zidan's skills and tools: web development, programming, Linux & systems, and everyday dev tools.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Skills — Zidan">
-<meta property="og:description" content="Zidan's skills and tools: web development, programming, Linux & systems, and everyday dev tools.">
-<meta property="og:image" content="images/profile.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Skills — Zidan">
-<meta name="twitter:description" content="Zidan's skills and tools: web development, programming, Linux & systems, and everyday dev tools.">
-<meta name="twitter:image" content="images/profile.jpg">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<!-- Google Analytics: replace G-XXXXXXXXXX with your real GA4 Measurement ID from analytics.google.com -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d11">
+  <meta name="description" content="Technologies and areas Zidan is learning and using across web development, programming, Linux, and tools.">
+  <link rel="canonical" href="https://zidanz.my.id/elements.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zidan">
+  <meta property="og:title" content="Skills & Tools — Zidan">
+  <meta property="og:description" content="Technologies and areas Zidan is learning and using across web development, programming, Linux, and tools.">
+  <meta property="og:url" content="https://zidanz.my.id/elements.html">
+  <meta property="og:image" content="https://zidanz.my.id/images/hero-bg.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Skills & Tools — Zidan">
+  <meta name="twitter:description" content="Technologies and areas Zidan is learning and using across web development, programming, Linux, and tools.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <title>Skills & Tools — Zidan</title>
 </head>
-<body>
+<body data-page="skills">
 <a class="skip-link" href="#main">Skip to content</a>
-<header id="topbar">
-  <div class="container nav">
-    <a class="wordmark" href="index.html">zidan<span>.</span></a>
-    <nav class="primary-nav" aria-label="Primary">
-      <div class="links">
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="generic.html">About</a>
-        <a class="active" href="elements.html">Skills</a>
-        <a href="index.html#contact">Contact</a>
-      </div>
-      <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle light/dark theme">☾</button>
+<header class="site-header" id="topbar">
+  <div class="container nav-shell">
+    <a class="brand" href="index.html" aria-label="Zidan home">
+      <span class="brand-mark">z</span><span class="brand-name">zidan<span>.</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-controls="siteNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="index.html" data-page-link="home">Home</a>
+      <a href="projects.html" data-page-link="projects">Projects</a>
+      <a href="generic.html" data-page-link="about">About</a>
+      <a href="elements.html" data-page-link="skills">Skills</a>
+      <a class="nav-github" href="https://github.com/zidanshaw" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </nav>
   </div>
 </header>
-
 <main id="main">
-  <header class="page-head container">
-    <p class="kicker">Skills &amp; technologies</p>
-    <h1>What I work with.</h1>
-    <p class="page-intro">Tools and areas I'm currently learning, practicing, and turning into projects.</p>
-  </header>
-
-  <section class="section" style="padding-top:0">
-    <div class="container">
-      <div class="index-list">
-        <article class="index-row-static">
-          <span class="index-num">01</span>
-          <div><h3>Web Development</h3><p>HTML5 · CSS3 · Responsive Design · JavaScript · TypeScript</p></div>
-        </article>
-        <article class="index-row-static">
-          <span class="index-num">02</span>
-          <div><h3>Programming</h3><p>Logic · Problem Solving · Python · Code Reading · Small Projects</p></div>
-        </article>
-        <article class="index-row-static">
-          <span class="index-num">03</span>
-          <div><h3>Linux &amp; Systems</h3><p>Terminal · Configuration · OS Experiments · System Setup</p></div>
-        </article>
-        <article class="index-row-static">
-          <span class="index-num">04</span>
-          <div><h3>Tools</h3><p>Git · GitHub · VS Code · Bash · JSON · FastAPI · SQL · SQLite</p></div>
-        </article>
-      </div>
+  <header class="page-intro container"><div class="page-topline"><span class="eyebrow">Tools &amp; technologies</span><span class="page-index">03 — SKILLS</span></div><h1>A toolkit that keeps evolving.</h1><p>These are the technologies and areas I work with or am actively learning. This is a snapshot, not a claim that I've mastered every item.</p></header>
+  <section class="section" style="padding-top:15px">
+    <div class="container skills-grid">
+      <article class="skill-card reveal"><div class="skill-card-top"><span>01 / FRONTEND</span><span>01</span></div><h2>Web development</h2><p>Building and styling responsive interfaces with a focus on structure, accessibility, and maintainability.</p><div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span></div></article>
+      <article class="skill-card reveal"><div class="skill-card-top"><span>02 / CODE</span><span>02</span></div><h2>Programming</h2><p>Learning programming fundamentals, reading code, and using small projects to practice problem solving.</p><div class="skill-tags"><span>Python</span><span>Logic</span><span>Problem solving</span></div></article>
+      <article class="skill-card reveal"><div class="skill-card-top"><span>03 / SYSTEMS</span><span>03</span></div><h2>Operating systems</h2><p>Exploring system configuration, command-line workflows, and how operating systems fit together.</p><div class="skill-tags"><span>Linux</span><span>Windows</span><span>Bash</span><span>UEFI</span></div></article>
+      <article class="skill-card reveal"><div class="skill-card-top"><span>04 / TOOLING</span><span>04</span></div><h2>Tools &amp; data</h2><p>Using version control, editors, lightweight APIs, and simple data storage in practical experiments.</p><div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>FastAPI</span><span>SQL</span><span>SQLite</span></div></article>
     </div>
   </section>
+  <section class="section" style="padding-top:0"><div class="container contact-band reveal"><span class="eyebrow">Keep exploring</span><h2>Tools are only useful when you build with them.</h2><p>See how these technologies show up in the projects and experiments on this site.</p><a class="button button-primary" href="projects.html">View projects <span class="arrow">↗</span></a></div></section>
 </main>
-
-<footer id="contact">
-  <div class="container footer-grid">
-    <div>
-      <h2>Keep learning.</h2>
-      <p>Zidan · Indonesia</p>
-      <p>© Zidan</p>
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-main">
+      <div>
+        <a class="footer-brand" href="index.html">zidan<span>.</span></a>
+        <p class="footer-note">Learning by building. Based in Indonesia.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="projects.html">Projects</a><a href="generic.html">About</a>
+        <a href="elements.html">Skills</a><a href="https://github.com/zidanshaw" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
     </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> Zidan Azka</span><span>Designed and built with care.</span></div>
   </div>
 </footer>
-
 <script src="assets/main.js" defer></script>
-</body>
-</html>
+</body></html>
