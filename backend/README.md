@@ -1,18 +1,23 @@
-# Optional FastAPI backend
+# Optional portfolio API
 
-The portfolio remains deployable as a static site. This backend adds a small API and SQLite data layer without making the frontend depend on it.
+The portfolio frontend is a static site. It reads project cards directly from `data/projects.json` and does not require this API to run.
 
-## Run
+This FastAPI service is an optional alternative for deployments that need a database-backed project endpoint. It initializes a local SQLite database from the same JSON catalogue when the application starts.
+
+## Run locally
+
+From the repository root:
 
 ```bash
-cd backend
 python -m venv .venv
-# Windows: .venv\Scripts\activate
-# Linux/macOS: source .venv/bin/activate
-pip install -r requirements.txt
-uvicorn main:app --reload
+. .venv/bin/activate
+pip install -r backend/requirements.txt
+uvicorn backend.main:app --reload
 ```
 
-Open `http://127.0.0.1:8000`.
+The API provides:
 
-The frontend tries `/api/projects` first and falls back to `data/projects.json`, so GitHub Pages/static hosting still works.
+- `GET /api/health` for a health check.
+- `GET /api/projects` for the project catalogue.
+
+The SQLite database is generated at `backend/portfolio.db` on startup. It is runtime data and does not need to be committed.
