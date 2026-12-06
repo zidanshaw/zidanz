@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/project-android.html",
+      "destination": "/project-iot.html",
+      "permanent": true
+    },
+    {
+      "source": "/project-dualboot.html",
+      "destination": "/projects.html",
+      "permanent": true
+    }
+  ]
+}

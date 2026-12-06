@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+<title id="title">Connected device network</title>
+<desc id="desc">A central microcontroller connects to a sensor, cloud service, and automated device.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17252a"/><stop offset="1" stop-color="#0b1217"/></linearGradient>
+<linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263f3b"/><stop offset="1" stop-color="#152422"/></linearGradient>
+</defs>
+<rect width="800" height="480" rx="28" fill="url(#bg)"/>
+<g fill="none" stroke="#b9f36b" stroke-opacity=".58" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 10"><path d="M400 240 190 122M400 240 608 122M400 240 190 360M400 240 610 360"/></g>
+<g fill="#b9f36b"><circle cx="400" cy="240" r="7"/><circle cx="190" cy="122" r="6"/><circle cx="608" cy="122" r="6"/><circle cx="190" cy="360" r="6"/><circle cx="610" cy="360" r="6"/></g>
+<rect x="292" y="150" width="216" height="180" rx="22" fill="url(#chip)" stroke="#b9f36b" stroke-opacity=".65" stroke-width="2"/>
+<rect x="344" y="190" width="112" height="100" rx="13" fill="#0b1317" stroke="#85d9d0" stroke-opacity=".7"/>
+<path d="M367 220h66M367 241h48M367 262h58" stroke="#b9f36b" stroke-width="6" stroke-linecap="round"/>
+<g stroke="#85d9d0" stroke-width="3" stroke-linecap="round"><path d="M320 136v14m32-14v14m32-14v14m32-14v14m32-14v14m32-14v14m32-14v14"/><path d="M320 330v14m32-14v14m32-14v14m32-14v14m32-14v14m32-14v14m32-14v14"/></g>
+<g fill="#111a20" stroke="#85d9d0" stroke-width="2"><rect x="112" y="70" width="156" height="104" rx="15"/><rect x="530" y="70" width="156" height="104" rx="15"/><rect x="112" y="308" width="156" height="104" rx="15"/><rect x="532" y="308" width="156" height="104" rx="15"/></g>
+<g fill="#b9f36b"><circle cx="190" cy="113" r="13"/><circle cx="608" cy="113" r="13"/><circle cx="190" cy="350" r="13"/><circle cx="610" cy="350" r="13"/></g>
+<g fill="#e3ece9" font-family="monospace" font-size="15" text-anchor="middle"><text x="190" y="148">SENSOR</text><text x="608" y="148">CLOUD</text><text x="190" y="385">DEVICE</text><text x="610" y="385">AUTOMATION</text></g>
+<text x="400" y="448" fill="#91a19e" font-family="monospace" font-size="12" text-anchor="middle">CONNECTED SYSTEMS / IOT EXPLORATION</text>
+</svg>

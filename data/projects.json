@@ -1,10 +1,10 @@
 [
   {
-    "id": "profile",
+    "id": "frontend",
     "number": "01",
-    "title": "Personal Profile Website",
-    "description": "A lightweight portfolio built with HTML, CSS, and TypeScript.",
-    "category": "Web",
+    "title": "Frontend Development",
+    "description": "Responsive interfaces built with semantic HTML, CSS, and TypeScript.",
+    "category": "Frontend",
     "href": "project-profile.html",
     "image": "images/project-profile.svg"
   },
@@ -27,21 +27,12 @@
     "image": "images/project-minecraft.jpg"
   },
   {
-    "id": "android",
+    "id": "iot",
     "number": "04",
-    "title": "Android Experiments",
-    "description": "Launcher configuration, ROM research, and device testing.",
-    "category": "Android",
-    "href": "project-android.html",
-    "image": "images/project-android.svg"
-  },
-  {
-    "id": "dualboot",
-    "number": "05",
-    "title": "Dual Boot Setup",
-    "description": "Windows, Linux, partitions, and UEFI boot configuration.",
-    "category": "Systems",
-    "href": "project-dualboot.html",
-    "image": "images/project-dualboot.svg"
+    "title": "IoT Project",
+    "description": "Exploring connected devices, sensor data, and simple automation.",
+    "category": "IoT",
+    "href": "project-iot.html",
+    "image": "images/project-iot.svg"
   }
 ]

@@ -6,7 +6,7 @@ const failures = [];
 const htmlFiles = fs.readdirSync(root).filter((file) => file.endsWith('.html')).sort();
 const requiredFiles = [
   'index.html', 'projects.html', 'generic.html', 'elements.html', '404.html',
-  'assets/css/main.css', 'assets/main.js', 'src/main.ts', 'data/projects.json',
+  'assets/css/main.css', 'assets/main.js', 'src/main.ts', 'data/projects.json', 'robots.txt', 'sitemap.xml', 'vercel.json', 'project-iot.html', 'images/project-iot.svg',
 ];
 
 for (const file of requiredFiles) {
@@ -86,6 +86,59 @@ const jsPath = path.join(root, 'assets/main.js');
 if (fs.existsSync(jsPath)) {
   const js = fs.readFileSync(jsPath, 'utf8');
   if (!js.includes('initNavigation') || !js.includes('initProjectBrowser')) failures.push('assets/main.js: generated frontend bundle is missing required behavior');
+}
+
+
+// SEO: every indexable page has a self-referencing canonical and a useful description.
+for (const file of htmlFiles) {
+  const html = fs.readFileSync(path.join(root, file), 'utf8');
+  if (!html.includes('name="description"')) failures.push(file + ': missing meta description');
+  if (file !== '404.html' && !html.includes('rel="canonical"')) failures.push(file + ': missing canonical URL');
+  if (file === '404.html' && !html.includes('noindex')) failures.push('404.html: should not be indexed');
+  if (html.includes('class="brand"')) failures.push(file + ': obsolete top-left wordmark remains');
+}
+const homeHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+if (!homeHtml.includes('application/ld+json') || !homeHtml.includes('"@type": "Person"')) {
+  failures.push('index.html: missing Person structured data');
+}
+const sitemapPath = path.join(root, 'sitemap.xml');
+if (fs.existsSync(sitemapPath)) {
+  const sitemap = fs.readFileSync(sitemapPath, 'utf8');
+  const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+  if (!sitemapUrls.length) failures.push('sitemap.xml: no URLs found');
+  if (sitemapUrls.some((url) => !url.startsWith('https://zidanz.my.id/'))) failures.push('sitemap.xml: contains a non-canonical host');
+  for (const url of sitemapUrls) {
+    const pathname = new URL(url).pathname;
+    const file = pathname === '/' ? 'index.html' : pathname.slice(1);
+    if (!fs.existsSync(path.join(root, file))) failures.push('sitemap.xml: URL has no local page ' + url);
+  }
+}
+const redirectsPath = path.join(root, 'vercel.json');
+if (fs.existsSync(redirectsPath)) {
+  try {
+    const config = JSON.parse(fs.readFileSync(redirectsPath, 'utf8'));
+    for (const redirect of config.redirects || []) {
+      const target = redirect.destination ? redirect.destination.replace(/^\//, '') : '';
+      if (target && !fs.existsSync(path.join(root, target))) failures.push('vercel.json: redirect target is missing ' + redirect.destination);
+    }
+  } catch (error) {
+    failures.push('vercel.json: invalid JSON (' + error.message + ')');
+  }
+}
+if (fs.existsSync(projectsPath)) {
+  try {
+    const projects = JSON.parse(fs.readFileSync(projectsPath, 'utf8'));
+    const projectsHtml = fs.readFileSync(path.join(root, 'projects.html'), 'utf8');
+    const cards = [...projectsHtml.matchAll(/data-project-card\b/g)].length;
+    if (cards !== projects.length) failures.push('projects.html: ' + cards + ' cards do not match ' + projects.length + ' JSON project records');
+    const indexCards = [...homeHtml.matchAll(/class="project-card\b/g)].length;
+    if (indexCards !== projects.length) failures.push('index.html: ' + indexCards + ' featured cards do not match ' + projects.length + ' JSON project records');
+    for (const project of projects) {
+      if (!projectsHtml.includes('data-category="' + project.category + '"')) failures.push('projects.html: missing filter category ' + project.category);
+    }
+  } catch (error) {
+    failures.push('project catalogue checks failed (' + error.message + ')');
+  }
 }
 
 if (failures.length) {
